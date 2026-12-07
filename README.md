@@ -2,6 +2,8 @@
 
 A Chrome extension that scrapes your LinkedIn posts and generates in-depth analytics, writing analysis, and personalised coaching to improve your content performance.
 
+Built by [Colin Fitzpatrick](https://colinfitzpatrick.io). Load it unpacked in Chrome — there is no hosted web app.
+
 ## What It Does
 
 - **Scrapes your LinkedIn posts** directly from your profile — likes, comments, views, and full text
